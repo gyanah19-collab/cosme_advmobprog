@@ -1,6 +1,6 @@
 {
-    "name": "pelikuboxd",
-    "short_name": "pelikuboxd",
+    "name": "cosme_advmobprog",
+    "short_name": "cosme_advmobprog",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

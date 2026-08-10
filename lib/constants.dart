@@ -1,0 +1,1 @@
+const String metadataApi = 'https://api.microlink.io';
